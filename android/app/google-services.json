@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "733463138011",
+    "project_id": "taskassist-7bc4d",
+    "storage_bucket": "taskassist-7bc4d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733463138011:android:94cdfd57c96999102586fe",
+        "android_client_info": {
+          "package_name": "com.example.afrozkhan47"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrSNq8hHd79GPKDYzuO7I0JiFJdxsuNAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:733463138011:android:2eca1713e5b194682586fe",
+        "android_client_info": {
+          "package_name": "com.example.taskassist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrSNq8hHd79GPKDYzuO7I0JiFJdxsuNAQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
